@@ -229,5 +229,24 @@ text = "СТАРТ"
 layout_mode = 2
 theme_override_colors/font_color = Color(0.78, 0.84, 1, 0.5)
 theme_override_font_sizes/font_size = 15
-text = "Автотест: скриншот через 1.5 с — выход"
+text = "Нажми «СТАРТ» и собирай звёзды"
 horizontal_alignment = 1
+
+[node name="GameHint" type="Label" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = -52.0
+offset_right = -20.0
+offset_bottom = -22.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.78, 0.84, 1, 0.55)
+theme_override_font_sizes/font_size = 15
+text = "Мышь или WASD / стрелки — собирай звёзды"
+horizontal_alignment = 1
+vertical_alignment = 1
